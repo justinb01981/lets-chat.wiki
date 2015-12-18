@@ -1,6 +1,6 @@
 A simple fork of lets-chat that lets you do custom background CSS:
 
-![Screenshot](http://i.imgur.com/EiGaST7.png)
+![Screenshot](http://tinyurl.com/jbletschatfork)
 
 ![Let's Chat](http://i.imgur.com/EiGaST7.png)
 
