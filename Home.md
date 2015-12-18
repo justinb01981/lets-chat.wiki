@@ -1,3 +1,8 @@
+A simple fork of lets-chat that lets you do custom background CSS:
+Screenshots:(http://tinyurl.com/jbletschatfork)
+
+
+
 ![Let's Chat](http://i.imgur.com/EiGaST7.png)
 
 * [[Installation]]
